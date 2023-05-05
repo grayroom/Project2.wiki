@@ -28,5 +28,5 @@ description : Get file1 time status
 void blockcmp(void);
 `
 
-description : compare block size of file1 and file2
+description : Compare block size of file1 and file2
 
