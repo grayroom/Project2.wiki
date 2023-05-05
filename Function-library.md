@@ -6,7 +6,7 @@ void filestat1(void);
 
 description : Get file1 status
 
-#filestat2
+# filestat2
 
 `
 void filestat2(void);
@@ -14,7 +14,7 @@ void filestat2(void);
 
 description : Get file2 status
 
-#filetime1
+# filetime1
 
 `
 void filetime1(void);
@@ -22,7 +22,7 @@ void filetime1(void);
 
 description : Get file1 time status
 
-#blockcmp
+# blockcmp
 
 `
 void blockcmp(void);
