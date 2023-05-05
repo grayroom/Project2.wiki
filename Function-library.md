@@ -4,7 +4,7 @@
 void filestat1(void);
 `
 
-description : Get file1 status
+description : get file1 status
 
 # filestat2
 
@@ -12,7 +12,7 @@ description : Get file1 status
 void filestat2(void);
 `
 
-description : Get file2 status
+description : get file2 status
 
 # filetime1
 
@@ -20,7 +20,7 @@ description : Get file2 status
 void filetime1(void);
 `
 
-description : Get file1 time status
+description : get file1 time status
 
 # blockcmp
 
@@ -28,5 +28,5 @@ description : Get file1 time status
 void blockcmp(void);
 `
 
-description : Compare block size of file1 and file2
+description : compare block size of file1 and file2
 
